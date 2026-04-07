@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connect — Your Name</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <span class="nav-logo">YN</span>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="connect.html" class="active">Connect</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-main connect-main">
+    <div class="connect-layout">
+      <div class="connect-left">
+        <p class="eyebrow">Let's Talk</p>
+        <h1>Connect.</h1>
+        <p class="connect-desc">
+          Open to brand partnerships, freelance projects, and creative collaborations.
+          If you have something in mind, I'd love to hear about it.
+        </p>
+
+        <div class="contact-email">
+          <p class="label">Email</p>
+          <a href="mailto:you@email.com" class="email-link">you@email.com</a>
+        </div>
+
+        <div class="social-links">
+          <p class="label">Follow</p>
+          <div class="socials">
+            <a href="https://instagram.com" target="_blank" class="social-item">
+              <span class="social-name">Instagram</span>
+              <span class="social-handle">@yourhandle →</span>
+            </a>
+            <a href="https://dribbble.com" target="_blank" class="social-item">
+              <span class="social-name">Dribbble</span>
+              <span class="social-handle">@yourhandle →</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="social-item">
+              <span class="social-name">LinkedIn</span>
+              <span class="social-handle">@yourhandle →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="connect-right">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">Send Message</button>
+          <p class="form-note" id="form-note"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Your Name. All Rights Reserved.</p>
+    <div class="footer-links">
+      <a href="https://instagram.com" target="_blank">Instagram</a>
+      <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+      <a href="https://dribbble.com" target="_blank">Dribbble</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

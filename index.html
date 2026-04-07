@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Portfolio OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="os-page">
+
+  <!-- ─── Boot Screen ─────────────────────────────── -->
+  <div class="boot-screen" id="bootScreen">
+    <div class="boot-content">
+      <div class="boot-logo">YN</div>
+      <div class="boot-bar-track"><div class="boot-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ─── Desktop ─────────────────────────────────── -->
+  <div class="desktop" id="desktop">
+
+    <!-- Noise texture overlay -->
+    <div class="desktop-noise" aria-hidden="true"></div>
+
+    <!-- Desktop Hero (background text) -->
+    <div class="desktop-hero">
+      <p class="desktop-eyebrow">UI / Visual Designer</p>
+      <h1 class="desktop-name">Your<br>Name.</h1>
+      <p class="desktop-sub">Crafting clean, intentional<br>digital experiences.</p>
+    </div>
+
+    <!-- Desktop Icons -->
+    <div class="desktop-icons">
+      <div class="desktop-icon" data-window="win-about">
+        <img class="icon-img" src="https://framerusercontent.com/images/NZe8ayq3In7ymCpOzAUUJj7MGa0.webp" alt="About" draggable="false" />
+        <span>About.me</span>
+      </div>
+      <div class="desktop-icon" data-window="win-works">
+        <img class="icon-img" src="https://framerusercontent.com/images/qGP6cNhIjJjGwuJP1a1vWIEPg.webp" alt="Works" draggable="false" />
+        <span>Works</span>
+      </div>
+      <div class="desktop-icon" data-window="win-contact">
+        <img class="icon-img" src="https://framerusercontent.com/images/PFLG6HAt9Jmtz5EnZB3nAdvT4eA.webp" alt="Contact" draggable="false" />
+        <span>Contact</span>
+      </div>
+      <div class="desktop-icon" id="icon-resume">
+        <img class="icon-img" src="https://framerusercontent.com/images/pZ0X4WXWDMsqNVE2iivtkZPW88.webp" alt="Resume" draggable="false" />
+        <span>Resume.pdf</span>
+      </div>
+    </div>
+
+    <!-- ─── Windows ─────────────────────────────────── -->
+
+    <!-- About Window -->
+    <div class="window hidden" id="win-about" style="top:80px;left:100px;width:660px;">
+      <div class="window-titlebar">
+        <div class="traffic-lights">
+          <button class="tl tl-close" aria-label="Close"></button>
+          <button class="tl tl-min"   aria-label="Minimize"></button>
+          <button class="tl tl-max"   aria-label="Maximize"></button>
+        </div>
+        <span class="window-title">About.me</span>
+        <span class="tl-spacer"></span>
+      </div>
+      <div class="window-body">
+        <div class="about-os">
+          <div class="about-sidebar">
+            <div class="avatar-placeholder"></div>
+            <h2>Your Name</h2>
+            <p>UI / Visual Designer</p>
+            <span class="sidebar-btn" data-window="win-contact">Hire Me →</span>
+          </div>
+          <div class="about-content">
+            <section class="os-section">
+              <p class="os-label">Bio</p>
+              <p>I'm a UI &amp; Visual Designer with a passion for crafting clean, purposeful digital experiences. I believe great design is invisible — it guides, delights, and simply works.</p>
+              <p>With a background in both visual design and front-end development, I bridge the gap between aesthetics and function. Every project is an opportunity to solve a real problem beautifully.</p>
+            </section>
+            <section class="os-section">
+              <p class="os-label">Skills</p>
+              <div class="skills-grid">
+                <span class="skill-tag">UI Design</span>
+                <span class="skill-tag">Figma</span>
+                <span class="skill-tag">Branding</span>
+                <span class="skill-tag">Typography</span>
+                <span class="skill-tag">Design Systems</span>
+                <span class="skill-tag">HTML / CSS</span>
+                <span class="skill-tag">Prototyping</span>
+                <span class="skill-tag">User Research</span>
+              </div>
+            </section>
+            <section class="os-section">
+              <p class="os-label">Experience</p>
+              <div class="exp-row">
+                <span class="exp-yr">2023–Now</span>
+                <div>
+                  <strong>Freelance Designer</strong>
+                  <p>Brand identity, UI design, and web design for clients worldwide.</p>
+                </div>
+              </div>
+              <div class="exp-row">
+                <span class="exp-yr">2021–2023</span>
+                <div>
+                  <strong>Junior UI Designer — Agency Name</strong>
+                  <p>Product design and visual systems for digital-first brands.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Works Window -->
+    <div class="window hidden" id="win-works" style="top:60px;left:180px;width:820px;height:580px;">
+      <div class="window-titlebar">
+        <div class="traffic-lights">
+          <button class="tl tl-close" aria-label="Close"></button>
+          <button class="tl tl-min"   aria-label="Minimize"></button>
+          <button class="tl tl-max"   aria-label="Maximize"></button>
+        </div>
+        <span class="window-title">Works — Portfolio</span>
+        <span class="tl-spacer"></span>
+      </div>
+      <div class="window-body">
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="branding">Branding</button>
+          <button class="filter-btn" data-filter="ui">UI Design</button>
+          <button class="filter-btn" data-filter="web">Web Design</button>
+        </div>
+        <div class="os-portfolio-grid">
+          <div class="os-card" data-category="branding">
+            <div class="os-card-img" style="background:#1a1a2e;"></div>
+            <div class="os-card-info"><span class="work-tag">Branding</span><h3>Project One</h3></div>
+          </div>
+          <div class="os-card" data-category="ui">
+            <div class="os-card-img" style="background:#0d1b2a;"></div>
+            <div class="os-card-info"><span class="work-tag">UI Design</span><h3>Project Two</h3></div>
+          </div>
+          <div class="os-card" data-category="web">
+            <div class="os-card-img" style="background:#16213e;"></div>
+            <div class="os-card-info"><span class="work-tag">Web Design</span><h3>Project Three</h3></div>
+          </div>
+          <div class="os-card" data-category="branding">
+            <div class="os-card-img" style="background:#0f3460;"></div>
+            <div class="os-card-info"><span class="work-tag">Branding</span><h3>Project Four</h3></div>
+          </div>
+          <div class="os-card" data-category="ui">
+            <div class="os-card-img" style="background:#1b1b2f;"></div>
+            <div class="os-card-info"><span class="work-tag">UI Design</span><h3>Project Five</h3></div>
+          </div>
+          <div class="os-card" data-category="web">
+            <div class="os-card-img" style="background:#212121;"></div>
+            <div class="os-card-info"><span class="work-tag">Web Design</span><h3>Project Six</h3></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Window -->
+    <div class="window hidden" id="win-contact" style="top:100px;left:250px;width:640px;">
+      <div class="window-titlebar">
+        <div class="traffic-lights">
+          <button class="tl tl-close" aria-label="Close"></button>
+          <button class="tl tl-min"   aria-label="Minimize"></button>
+          <button class="tl tl-max"   aria-label="Maximize"></button>
+        </div>
+        <span class="window-title">Contact</span>
+        <span class="tl-spacer"></span>
+      </div>
+      <div class="window-body">
+        <div class="contact-os">
+          <div class="contact-info">
+            <p class="os-label">Let's Talk</p>
+            <h2>Get in<br>Touch.</h2>
+            <p>Open to brand partnerships, freelance projects, and creative collaborations.</p>
+            <a href="mailto:you@email.com" class="contact-email-link">you@email.com</a>
+            <div class="socials-os">
+              <a href="https://instagram.com" target="_blank" class="social-row">
+                <span>Instagram</span><span class="social-handle">@yourhandle →</span>
+              </a>
+              <a href="https://dribbble.com" target="_blank" class="social-row">
+                <span>Dribbble</span><span class="social-handle">@yourhandle →</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" class="social-row">
+                <span>LinkedIn</span><span class="social-handle">@yourhandle →</span>
+              </a>
+            </div>
+          </div>
+          <form class="contact-form-os" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="os-submit-btn">Send Message</button>
+            <p class="form-note" id="form-note"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── Dock ─────────────────────────────────────── -->
+    <div class="dock">
+      <div class="dock-item" data-window="win-about" title="About">
+        <img src="https://framerusercontent.com/images/NZe8ayq3In7ymCpOzAUUJj7MGa0.webp" alt="About" draggable="false" />
+        <span>About</span>
+      </div>
+      <div class="dock-item" data-window="win-works" title="Works">
+        <img src="https://framerusercontent.com/images/qGP6cNhIjJjGwuJP1a1vWIEPg.webp" alt="Works" draggable="false" />
+        <span>Works</span>
+      </div>
+      <div class="dock-sep"></div>
+      <div class="dock-item" data-window="win-contact" title="Contact">
+        <img src="https://framerusercontent.com/images/PFLG6HAt9Jmtz5EnZB3nAdvT4eA.webp" alt="Contact" draggable="false" />
+        <span>Contact</span>
+      </div>
+      <div class="dock-item" id="icon-resume-dock" title="Resume">
+        <img src="https://framerusercontent.com/images/pZ0X4WXWDMsqNVE2iivtkZPW88.webp" alt="Resume" draggable="false" />
+        <span>Resume</span>
+      </div>
+    </div>
+
+  </div><!-- /desktop -->
+
+  <script src="main.js"></script>
+</body>
+</html>
